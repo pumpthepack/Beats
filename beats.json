@@ -1,0 +1,64 @@
+[
+  {
+    "id": "beat-001",
+    "title": "Neon Drift",
+    "genre": "R&B / Trap",
+    "bpm": 88,
+    "key": "D minor",
+    "mood": [
+      "moody",
+      "late-night",
+      "spacey"
+    ],
+    "cover": "assets/images/cover-placeholder.svg",
+    "audio": "assets/audio/neon-drift.mp3",
+    "licenses": {
+      "basic": {
+        "price": 29,
+        "label": "MP3 (Basic)",
+        "payment_link": ""
+      },
+      "premium": {
+        "price": 59,
+        "label": "WAV + Stems (Premium)",
+        "payment_link": ""
+      },
+      "unlimited": {
+        "price": 129,
+        "label": "Unlimited (WAV+STEMS)",
+        "payment_link": ""
+      }
+    }
+  },
+  {
+    "id": "beat-002",
+    "title": "Pastel Skies",
+    "genre": "Pop / Soul",
+    "bpm": 96,
+    "key": "G major",
+    "mood": [
+      "uplifting",
+      "summer",
+      "smooth"
+    ],
+    "cover": "assets/images/cover-placeholder.svg",
+    "audio": "assets/audio/pastel-skies.mp3",
+    "licenses": {
+      "basic": {
+        "price": 29,
+        "label": "MP3 (Basic)",
+        "payment_link": ""
+      },
+      "premium": {
+        "price": 59,
+        "label": "WAV + Stems (Premium)",
+        "payment_link": ""
+      },
+      "unlimited": {
+        "price": 129,
+        "label": "Unlimited (WAV+STEMS)",
+        "payment_link": ""
+      }
+    }
+  }
+]
